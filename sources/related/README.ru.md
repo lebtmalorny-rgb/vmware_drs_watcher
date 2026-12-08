@@ -51,7 +51,7 @@
 | Akoush и др. | [PDF](2010-predicting-migration.pdf) |
 | Gulati и др., Pesto | [PDF у соавтора](https://www.waldspurger.org/carl/papers/pesto-socc11.pdf) |
 | OpenStack Neat | [PDF](openstack-neat.pdf) |
-| Kherbache и др. | [PDF](2015-scheduling-live-migrations.pdf) |
+| Kherbache и др. | [Оригинал](2015-scheduling-live-migrations.pdf) · [Русский PDF с рисунками](2015-scheduling-live-migrations.ru.pdf) · [Русский Markdown](2015-scheduling-live-migrations.ru.md) |
 | Resource Central | [PDF у Microsoft Research](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/10/Resource-Central-SOSP17.pdf) |
 
 На первой странице Entropy, Pesto и Resource Central указано отдельное условие о разрешении на повторное размещение. В таблице даны прямые ссылки на опубликованные авторами копии. Чтобы собрать все десять файлов в новой копии репозитория и сверить их с исследованными версиями, выполните из корня:

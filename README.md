@@ -15,11 +15,12 @@
 
 ## Переводы и дополнительные публикации
 
-| Перевод | Что в нём искать |
-|---|---|
-| [Gulati и др., HotCloud 2011](sources/2011-hotcloud-cloud-scale-resource-management.ru.md) | Псевдокод выбора миграции и три подхода к масштабированию балансировщика. |
-| [Gulati и др., VMware Technical Journal 2012](sources/2012-vmware-distributed-resource-management.ru.md) | Расчёт спроса, entitlement и дисбаланса, цена vMotion, DPM и результаты испытаний. |
-| [Патент US8095929B1](sources/US8095929-vmotion-cost-benefit.ru.md) | Варианты расчёта затрат и выгод, устойчивость спроса, фильтрация рекомендации и все 42 пункта формулы изобретения. |
+| Публикация | Русский перевод | Что в нём искать |
+|---|---|---|
+| Gulati и др., HotCloud 2011 | [PDF с рисунками](sources/2011-hotcloud-cloud-scale-resource-management.ru.pdf) · [Markdown](sources/2011-hotcloud-cloud-scale-resource-management.ru.md) | Псевдокод выбора миграции и три подхода к масштабированию балансировщика. |
+| Gulati и др., VMware Technical Journal 2012 | [PDF с рисунками](sources/2012-vmware-distributed-resource-management.ru.pdf) · [Markdown](sources/2012-vmware-distributed-resource-management.ru.md) | Расчёт спроса, entitlement и дисбаланса, цена vMotion, DPM и результаты испытаний. |
+| Kherbache и др., UCC 2015 | [PDF с рисунками](sources/related/2015-scheduling-live-migrations.ru.pdf) · [Markdown](sources/related/2015-scheduling-live-migrations.ru.md) | Как mVM выбирает параллельные миграции по топологии сети, скорости изменения страниц и доступной мощности. |
+| Патент US8095929B1 | [PDF с рисунками](sources/US8095929-vmotion-cost-benefit.ru.pdf) · [Markdown](sources/US8095929-vmotion-cost-benefit.ru.md) | Расчёт затрат и выгод, устойчивость спроса, фильтрация рекомендации и 42 пункта формулы изобретения. |
 
 В подборке дополнительных работ указаны страницы и данные для проверки моделей на стенде. Там есть ранний доклад об устройстве DRS, статья о реализации консолидации в OpenStack и исследования стоимости и параллелизма живых миграций. [Девять статей и доклад VMworld](sources/related/README.ru.md)
 
