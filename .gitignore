@@ -1,8 +1,11 @@
 # Local reference copies linked to their publishers in the research report.
-/sources/2011-hotcloud-cloud-scale-resource-management.pdf
-/sources/2012-vmware-distributed-resource-management.pdf
 /sources/drs-dump-insight-user-guide.pdf
 /sources/vsphere-6-understanding-drs-performance.pdf
 /sources/vsphere-6.5-drs-performance.pdf
 /sources/vsphere-6.7-drs-enhancements.pdf
 /sources/vsphere-7-load-balancing-performance.pdf
+
+# These publisher PDFs carry a notice requiring permission for reposting.
+/sources/related/2009-entropy.pdf
+/sources/related/2011-gulati-pesto.pdf
+/sources/related/2017-resource-central.pdf
